@@ -31,17 +31,17 @@ log = { workspace = true }
 base64 = { workspace = true }
 image = { workspace = true }
 pulldown-cmark = { version = "0.13.4", default-features = false }
-ehttp = { version = "0.7.1", default-features = false }
+ehttp = { version = "0.8.0", default-features = false }
 egui_extras = { workspace = true }
 web-time = "1.1.0"
 time = { version = "0.3.55", features = ["local-offset"] }
 lyon_tessellation = "1.0"
-usvg = "0.48"
+usvg = "0.50"
 tiny-skia = { workspace = true }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 rayon = "1"
-vtracer = "0.6.5"
+vtracer = "1.0.0"
 
 [build-dependencies]
 toml = "1"
