@@ -11,8 +11,8 @@ workspace = true
 [dependencies]
 lizard-doc = { workspace = true }
 lizard-color = { workspace = true }
-naga = { version = "30.0.1", features = ["wgsl-in"] }
+naga = { version = "31.0.1", features = ["wgsl-in"] }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-wgpu = "30.0.1"
-pollster = "0.4"
+wgpu = "31.0.1"
+pollster = "1.0"
